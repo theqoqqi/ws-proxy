@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Compiled code
+dist/
+
+# Config files
+.env
+.env*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
