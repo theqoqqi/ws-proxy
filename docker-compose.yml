@@ -1,0 +1,9 @@
+services:
+  ws-proxy:
+    build: .
+    container_name: ws-proxy-app
+    restart: unless-stopped
+    ports:
+      - "${PORT}:${PORT}"
+    env_file:
+      - .env
